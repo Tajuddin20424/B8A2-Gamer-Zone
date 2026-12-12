@@ -3,20 +3,21 @@
     margin: 0px;
     padding: 0px;
 }
+
 /* shared style end */
 
 /* container part one start */
-.nav-items{
+.nav-items {
     display: flex;
     margin-top: 30px;
     margin-left: 120px;
     margin-right: 120px;
     margin-bottom: 80px;
-    
+
 }
 
 header {
-   
+
     font-size: 24px;
     align-items: center;
 }
@@ -105,15 +106,15 @@ nav li a {
 
 }
 
-.banner-styles{
-     /* background-image: url(/styles/images/Group\ 14.png);
+.banner-styles {
+    /* background-image: url(/styles/images/Group\ 14.png);
      background-repeat: no-repeat; */
-     
+
 }
 
-.banner-contant li{
+.banner-contant li {
     list-style: none;
-   
+
 }
 
 .text1 {
@@ -237,7 +238,7 @@ nav li a {
     text-align: right;
 }
 
-#btn1{
+#btn1 {
     margin-top: 20px;
     border-radius: 30px;
     text-align: center;
@@ -247,6 +248,7 @@ nav li a {
     border: none;
     color: #FFFFFF;
 }
+
 /* container part three end */
 
 /* container part fourth start */
@@ -287,7 +289,7 @@ nav li a {
     border-radius: 16px;
     padding: 20px;
     gap: 30px;
-   
+
 }
 
 
@@ -489,7 +491,8 @@ nav li a {
 /* footer section part start */
 
 .footer_styles {
-    display: flex;
+    /* display: flex; */
+
 
     /* margin-top: 30px; */
     background-color: black;
@@ -497,20 +500,29 @@ nav li a {
     /* text-align: center; */
 }
 
- .text_styles {
+.text_styles {
+    /* display: flex; */
     color: #F948B2;
-    display: flex;
+    /* display: flex; */
     /* margin: 20px; */
-    
     align-items: center;
     text-align: center;
 }
 
 .footer-text-color>ul {
+    /* align-items: center; */
+    text-align: center;
     color: white;
     list-style: none;
-    display: flex;
-   margin: 20px;
+    /* display: flex; */
+    margin: 20px;
+    /* align-items: center; */
+}
+
+.section-title{
+    display:flex;
+    /* align-items: center;
+    text-align: center; */
 }
 
 

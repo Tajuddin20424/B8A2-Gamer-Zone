@@ -1,260 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>B8A2-Gamer-Zone</title>
-    <link rel="stylesheet" href="styles/gamerzoon.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gamer | Play Free Online Games Instantly</title>
+  <meta name="description" content="Gamer – play 1000s of free online games instantly in your browser. No downloads, no installs.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <!-- container part one start -->
 
-    <header>
-        <nav class="nav-items">
-            <div class="text-styles">
-                <img src="styles/images/Frame.png" alt="">
-                <h3 class="section-title"><span class="color-primary">G</span>amer</h3>
-            </div>
-            <ul class="color-styles">
-                <li><a href="">About Us</a></li>
-                <li><a href="">Developers</a></li>
-                <div class="box">
-                    <li><a href="">Follow Us On</a></li>
-                    <li><i class="fa-brands fa-youtube"></i></li>
-                    <li><i class="fa-brands fa-tiktok"></i></li>
-                </div>
-
-            </ul>
-        </nav>
-    </header>
-
-    <!-- container part one end -->
-
-    <!-- container part two start -->
-
-    <div class="banner-contant">
-        <div class="banner-styles">
-            <p class="text1">Play Like The</p>
-            <p class="text2"><span>G.</span><span>O.</span><span>A.</span><span>T.</span></p>
-            <ul>
-                <li class="text3"><i class="fa-solid fa-play"></i> 1-Click instant play</i></li>
-                <li class="text3"><i class="fa-solid fa-arrow-down"></i> No Download</li>
-                <li class="text3"><i class="fa-solid fa-user-group"></i> 1000s of supported online games</li>
-            </ul>
-            <button class="btn1">Sign In</button>
-            <button class="btn2">Go Rogue</button>
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo"><img src="images/logo-controller.png" alt=""><span><b>G</b>amer</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#games">Games</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#careers">Careers</a>
+      </nav>
+      <div class="nav-right">
+        <div class="socials">
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
         </div>
-
-        <div class="img-styles ">
-            <img class="img-styles" src="styles/images/Group 18.png" alt="">
-
-        </div>
+        <button class="fav-btn" id="favNav" aria-label="Show favourites"><i class="fa-solid fa-heart"></i><span id="favCount"></span></button>
+        <a href="#games" class="btn btn-primary btn-sm">Play Now</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
     </div>
+  </header>
 
-    <!-- container part two end -->
-
-    <!-- container part three start -->
-
-    <div class="contant">
-        <div class="img-style">
-            <img src="styles/images/pngwing 4.png" alt="">
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="glow g1"></div><div class="glow g2"></div>
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <span class="pill"><span class="dot"></span> 12,480 players online now</span>
+          <p class="hero-small">Play like the</p>
+          <h1 class="goat"><span>G.</span><span>O.</span><span>A.</span><span>T.</span></h1>
+          <ul class="hero-list">
+            <li><i class="fa-solid fa-bolt"></i> 1-click instant play</li>
+            <li><i class="fa-solid fa-cloud-arrow-down"></i> No downloads, no installs</li>
+            <li><i class="fa-solid fa-gamepad"></i> 1000s of free online games</li>
+          </ul>
+          <div class="hero-btns">
+            <a href="#games" class="btn btn-primary"><i class="fa-solid fa-play"></i> Start Playing</a>
+            <a href="#categories" class="btn btn-ghost">Browse Categories</a>
+          </div>
         </div>
-        <div class="text-style">
-            <h1 class="text-styles1">We are gamer</h1>
-            <p class="text-styles2">An international digital games and entertainment company. We develop, publish and
-                distribute multiplayer<br>mobile games. We reach over 400 million players each month and our audience
-                keeps
-                growing.</p>
-            <a href="http://fb.com"> <button id="btn1">know more</button></a>
-            <p class="text-styles3">Our purpose...</p>
-            <p class="text-styles4">“unleash the gamer in everyone”</p>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="card-stack">
+            <img src="images/games/blade-of-embers.jpg" class="c1" alt="">
+            <img src="images/games/vortex.jpg" class="c2" alt="">
+            <img src="images/games/frontier-rider.jpg" class="c3" alt="">
+          </div>
+          <div class="float-chip f1"><i class="fa-solid fa-trophy"></i><div><b>New high score!</b><small>Vortex · 98,420 pts</small></div></div>
+          <div class="float-chip f2"><i class="fa-solid fa-star"></i><div><b>4.8 rating</b><small>from 2M+ players</small></div></div>
         </div>
-    </div>
-
-    <!-- container part three end -->
-
-    <!-- container part fourth start -->
-
-    <div class="container-styles">
-        <div class="text-style">
-            <h2 class="text-color3">Online Games <span class="text-color1">Funny Videos</span></h2>
-            <p class="text-color2">A Collection of Hilarious Videos to Brighten Your Day</p>
+      </div>
+      <div class="container">
+        <div class="stats reveal">
+          <div><b data-count="1000" data-suffix="+">0</b><span>Free games</span></div>
+          <div><b data-count="400" data-suffix="M">0</b><span>Players a month</span></div>
+          <div><b data-count="0">0</b><span>Downloads needed</span></div>
+          <div><b data-count="150" data-suffix="+">0</b><span>Countries</span></div>
         </div>
-        <div class="cart">
-            <!-- <div>
-                <img src="styles/images/Rectangle 4.png" alt="">
-                <p class="text-primary">No Download. No Installs. Play<br>games Instantly on Gamer</p>
-            </div>
-            <div>
-                <img src="styles/images/Rectangle 5.png" alt="">
-                <p class="text-primary">Did you score? #unblocked games<br>#school</p>
-            </div>
-            <div>
-                <img src="styles/images/Rectangle 7.png" alt="">
-                <p class="text-primary">Breaking game records<br>like OG</p>
-            </div>
-            <div>
-                <img src="styles/images/Rectangle 6.png" alt="">
-                <p class="text-primary">Busted gaming on school laptop,<br>but you are still lit.</p>
-            </div> -->
-            <img src="styles/images/Rectangle 4.png" alt="">
-            <!-- <p class="text-primary">No Download. No Installs. Play<br>games Instantly on Gamer</p> -->
-            <img src="styles/images/Rectangle 5.png" alt="">
-            <!-- <p class="text-primary">Did you score? #unblocked games<br>#school</p> -->
-            <img src="styles/images/Rectangle 7.png" alt="">
-            <!-- <p class="text-primary">Breaking game records<br>like OG</p> -->
-            <img src="styles/images/Rectangle 6.png" alt="">
-            <!-- <p class="text-primary">Busted gaming on school laptop,<br>but you are still lit.</p> -->
+      </div>
+    </section>
 
+    <!-- ============ GAME LIBRARY ============ -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Game library</span>
+            <h2>Popular Games <span class="grad">Right Now</span></h2>
+          </div>
+          <div class="tools">
+            <label class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="search" type="search" placeholder="Search games..." aria-label="Search games"></label>
+            <select id="sort" aria-label="Sort games">
+              <option value="popular">Most played</option>
+              <option value="rating">Top rated</option>
+              <option value="name">A – Z</option>
+            </select>
+          </div>
         </div>
-    </div>
+        <div class="chips reveal" id="chips"></div>
+        <div class="games" id="gameGrid"></div>
+        <p class="empty" id="empty" hidden><i class="fa-solid fa-ghost"></i> No games found. Try another search or category.</p>
+      </div>
+    </section>
 
-    <!-- container part fourth end -->
-
-    <!-- container part fifth start -->
-
-    <div class="nav-styles1">
-        <div class="container-style1">
-            <h2> <span class="color1">Play Instantly,</span> <br>No Downloads<br>No Inst</h2>
-            <p class="color2">Play games online for free without<br>downloading. Just click the Play button<br>and play
-                instantly in your
-                browser.</p>
+    <!-- ============ CATEGORIES ============ -->
+    <section class="section section-alt" id="categories">
+      <div class="container">
+        <div class="center-head reveal">
+          <span class="eyebrow">Categories</span>
+          <h2>Find Your <span class="grad">Favourite Genre</span></h2>
+          <p>Pick a category to jump straight to its games.</p>
         </div>
+        <div class="cats" id="catGrid"></div>
+      </div>
+    </section>
 
+    <!-- ============ PLAY ANYWHERE ============ -->
+    <section class="section">
+      <div class="container split">
+        <div class="device-art reveal">
+          <div class="device laptop"><img src="images/games/dragon-siege.jpg" alt=""><span><i class="fa-solid fa-laptop"></i> Laptop</span></div>
+          <div class="device tablet"><img src="images/games/lily-and-whiskers.jpg" alt=""><span><i class="fa-solid fa-tablet-screen-button"></i> Tablet</span></div>
+          <div class="device mobile"><img src="images/games/mini-guardians.jpg" alt=""><span><i class="fa-solid fa-mobile-screen"></i> Phone</span></div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Any device</span>
+          <h2>Play Games Online <span class="grad">Anywhere, Anytime</span></h2>
+          <p class="lead">PC, dad's phone, mom's tablet or your Chromebook. With Gamer you can play your favourite games for free, on any device, right in the browser.</p>
+          <div class="perks">
+            <div><i class="fa-solid fa-bolt"></i><b>Instant play</b><span>Click Play and the game loads in seconds.</span></div>
+            <div><i class="fa-solid fa-shield-halved"></i><b>Safe &amp; free</b><span>No installs, no hidden payments.</span></div>
+            <div><i class="fa-solid fa-floppy-disk"></i><b>Saved favourites</b><span>Heart a game and find it again later.</span></div>
+            <div><i class="fa-solid fa-earth-asia"></i><b>Play anywhere</b><span>Works on Windows, Mac, Android and iOS.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section-alt" id="about">
+      <div class="container about">
+        <div class="reveal">
+          <span class="eyebrow">About us</span>
+          <h2>We Are <span class="grad">Gamer</span></h2>
+          <p class="lead">An international digital games and entertainment company. We develop, publish and distribute multiplayer games, reaching over 400 million players every month, and our audience keeps growing.</p>
+          <blockquote>
+            <small>Our purpose</small>
+            “Unleash the gamer in everyone.”
+          </blockquote>
+        </div>
+        <div class="about-cards reveal">
+          <div><i class="fa-solid fa-users"></i><b>400M+</b><span>Monthly players</span></div>
+          <div><i class="fa-solid fa-gamepad"></i><b>1,000+</b><span>Browser games</span></div>
+          <div><i class="fa-solid fa-code"></i><b>250+</b><span>Team members</span></div>
+          <div><i class="fa-solid fa-globe"></i><b>4</b><span>Studios worldwide</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAREERS ============ -->
+    <section class="section" id="careers">
+      <div class="container split careers">
+        <div class="reveal">
+          <span class="eyebrow">Careers</span>
+          <h2>Join the <span class="grad">Team</span></h2>
+          <p class="lead">We are always looking for talented people to help us make great games for millions of players around the world.</p>
+          <div class="chips small" id="jobChips"></div>
+          <ul class="jobs" id="jobList"></ul>
+        </div>
+        <div class="team-art reveal"><img src="images/team.png" alt="Illustration of kids playing together"></div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="cta">
+      <div class="container cta-inner reveal">
         <div>
-            <img class="img-styles1" src="styles/images/Rectangle 55.png" alt="">
-            <img src="styles/images/Rectangle 66.png" alt="">
+          <h2>Never miss a new game</h2>
+          <p>Get the newest games and weekly top picks in your inbox.</p>
         </div>
+        <form id="newsletter" novalidate>
+          <input id="email" type="email" placeholder="Enter your email" aria-label="Email address">
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          <p id="formMsg" class="form-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><img src="images/logo-controller.png" alt=""><span><b>G</b>amer</span></a>
+        <p>Free online games you can play instantly in your browser. No downloads, no installs.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#games">Games</a><a href="#categories">Categories</a><a href="#about">Our Story</a><a href="#careers">Careers</a></div>
+      <div><h4>Contact</h4><span>Dhaka, Bangladesh</span><a href="mailto:mttajuddin01@gmail.com">mttajuddin01@gmail.com</a><a href="tel:+8801754713814">+880 1754-713814</a></div>
+      <div><h4>Follow us</h4>
+        <div class="socials big">
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
     </div>
-
-    <!-- container part fifth end -->
-
-    <!-- container part six start -->
-
-    <div class="nav-styles2">
-        <div>
-            <img class="img-styles2" src="styles/images/Rectangle 67.png" alt="">
-            <img src="styles/images/Rectangle 66.png" alt="">
-        </div>
-        <div class="container-style2">
-            <h2><span class="color3">Play Games Online</span>Anywhere,<br>Anytime!</h2>
-            <p class="color4">PC. dad’s phone, mom’s tablet, or your Chromebook,<br>with Gamer you can play your
-                favorite games online <br>for free, any time, anywhere , on any device.</p>
-        </div>
-
+    <div class="container footer-bottom">
+      <span>© 2025 Gamer. All rights reserved.</span>
+      <span>Designed &amp; built by <b>Md. Tajuddin</b></span>
     </div>
+  </footer>
 
-    <!-- container part six end -->
+  <!-- ============ PLAY MODAL ============ -->
+  <div class="modal" id="playModal" aria-hidden="true">
+    <div class="modal-box" id="playBox"></div>
+  </div>
 
-    <!-- container part seven start -->
-
-    <div class="container-seven-styles">
-        <div class="swvwn-container-flex">
-            <h2 class="h2-style">Careers</h2>
-            <p class="h3-style">Gamer is driven to create the best and most fun games for our millions of<br>players
-                all around the world, and we,re always on the lookout for more top<br>talent to join our growing team.
-                If you,d
-                like to help us make great games<br>and be a part of Gamers bright future, we,d love to hear from you.
-            </p>
-            <div class="h4-style">
-                <p>Multimedia Artist + Data Engineer +<br>Adroid Engineer +<br>Server Developer +<br>Group Financial
-                    Accountant +<br>Senior User Acuisition Specialist +</p>
-                <p>Lisbon, Portugal<br>Lisbon, Portugal<br>Zoetermeer, Netherlands<br>Lisbon, Portugal<br>London, United
-                    Kingdom<br>Lisbon, Portugal</p>
-            </div>
-            <a href="http://facebook.com">
-                <button class="btn-style">See all positions</button>
-            </a>
-        </div>
-        <div class="img-group">
-            <img src="styles/images/Group 65.png" alt="">
-        </div>
-    </div>
-
-
-    <!-- container part seven end -->
-
-    <!-- container part eight start -->
-
-    <div class="img_styles">
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 11.png" alt="">
-            <h4>Action Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 12.png" alt="">
-            <h4>Adventure Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 13.png" alt="">
-            <h4>Arcade Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 14.png" alt="">
-            <h4>Educational Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 15.png" alt="">
-            <h4>Word Games</h4>
-        </div>
-    </div>
-    <div class="noton-div">
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 16.png" alt="">
-            <h4>Role Playing Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 17.png" alt="">
-            <h4>Music & Audio Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 18.png" alt="">
-            <h4>Puzzle Games</h4>
-        </div>
-        <div class="down-prof">
-            <img src="styles/images/Rectangle 19.png" alt="">
-            <h4>Strategy Games</h4>
-        </div>
-    </div>
-
-    <!-- container part eight end -->
-
-    <!-- footer section part start  -->
-
-    <div class="footer_styles">
-        <div class="text_styles">
-            <img src="styles/images/Frame.png" alt="">
-            <h3 class="section-title"><span class="color-primary">G</span><span class="footer-text-color">amer</span>
-            </h3>
-        </div>
-        <div class="footer-text-color">
-            <ul>
-                <li>Our Story</li>
-                <li>Games</li>
-                <li>Web Games</li>
-                <li>Careers</li>
-                <li>Support</li>
-                <li>My Account</li>
-        </div>
-
-    </div>
-
-
-
-
-
-
-    <!-- footer section part end  -->
-
-
-
-
-
-
-
+  <div class="toast" id="toast"></div>
+  <script src="js/app.js"></script>
 </body>
-
 </html>
